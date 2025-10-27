@@ -1,0 +1,11 @@
+Process ID,Burst Time,Priority,Arrival Time
+P1,2,4,0
+P2,3,3,2
+P3,1,5,4
+P4,4,2,6
+P5,2,1,8
+P6,3,7,10
+P7,2,9,12
+P8,4,6,14
+P9,1,8,15
+P10,3,10,18
